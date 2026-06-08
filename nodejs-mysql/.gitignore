@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+
+# dotenv environment variable files
+.env
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.pem
+*.key
+.aws/
